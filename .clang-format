@@ -1,0 +1,31 @@
+BasedOnStyle: LLVM
+IndentWidth: 4
+Language: Cpp
+AllowShortFunctionsOnASingleLine: Empty
+AlignAfterOpenBracket: BlockIndent
+BinPackArguments: false
+BinPackParameters: false
+BreakConstructorInitializers: AfterColon
+BreakInheritanceList: AfterColon
+BreakTemplateDeclarations: Yes
+ColumnLimit: 120
+DerivePointerAlignment: false
+InsertNewlineAtEOF: true
+LineEnding: LF
+PackConstructorInitializers: NextLineOnly
+PointerAlignment: Left
+QualifierAlignment: Custom
+QualifierOrder:
+  - inline
+  - static
+  - const
+  - constexpr
+  - volatile
+  - friend
+  - type
+  - restrict
+SeparateDefinitionBlocks: Always
+ShortNamespaceLines: 0
+SpaceBeforeCpp11BracedList: true
+SpaceInEmptyBlock: true
+Standard: c++20
