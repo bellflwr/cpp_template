@@ -8,7 +8,7 @@ BinPackParameters: false
 BreakConstructorInitializers: AfterColon
 BreakInheritanceList: AfterColon
 BreakTemplateDeclarations: Yes
-ColumnLimit: 120
+ColumnLimit: 80
 DerivePointerAlignment: false
 InsertNewlineAtEOF: true
 LineEnding: LF
